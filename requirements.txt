@@ -1,0 +1,17 @@
+streamlit
+sounddevice
+pydub
+vosk
+jiwer
+transformers
+torch ; platform_system != 'Darwin' or platform_machine != 'arm64'
+# For macOS arm64, install torch per official instructions
+rouge-score
+reportlab
+python-dotenv
+pandas
+pyyaml
+# Optional (comment in if you plan to use them)
+# pyannote.audio
+# torchaudio
+# faster-whisper
